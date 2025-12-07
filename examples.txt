@@ -1,0 +1,23 @@
+# Simple addition: 2 + 3
+2 3 add print
+
+# Subtraction and multiplication: (10 - 5) * 2
+10 5 sub 2 mul print
+
+# Countdown from 5
+# This program prints numbers from 5 down to 1
+#
+# Program with comments:
+# 5      # Push 5 (the number to start the countdown from)
+# dup    # Duplicate it, so we have a counter and a value to print
+# print  # Print the current number
+# 1      # Push 1
+# sub    # Subtract 1 from the counter
+# swap   # Swap the new counter and the old value
+# pop    # Pop the old value
+# dup    # Duplicate the counter to check for zero
+# jmpz 12 # If counter is 0, jump to the end (address 12)
+# jmp 1  # Jump back to the start of the loop (address 1)
+#        # End of loop (address 12)
+# pop    # Pop the final 0 from the stack
+5 dup print 1 sub swap pop dup jmpz 12 jmp 1 pop
